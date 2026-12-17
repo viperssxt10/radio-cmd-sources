@@ -1,0 +1,38 @@
+[
+  {
+    "name": "JS8Call-3.0.3.tar.gz",
+    "url": "https://codeload.github.com/JS8Call-improved/JS8Call-improved/tar.gz/refs/tags/v3.0.3",
+    "sha256": "34385006bb026c387afeaafcb714315b76a35f2beb38e5ae104a85d6961e21a3",
+    "evidence": "tag v3.0.3, 4c592bd9a034f18178a3e7179db92acb14939668"
+  },
+  {
+    "name": "SDRPlusPlus-65a0e11.tar.gz",
+    "url": "https://codeload.github.com/AlexandreRouma/SDRPlusPlus/tar.gz/65a0e11d3d0c2a6484988fe0a5855eee036f743a",
+    "sha256": "fc870e7f7b36a12c3abc49bded6c85c8219c31df99e071e6c473ee7b3922b87f",
+    "evidence": "SDR++ build-time candidate"
+  },
+  {
+    "name": "ffmpeg-5418fbb7f44a7b63aec5ea768c6069045078d5fd.tar.gz",
+    "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/5418fbb7f44a7b63aec5ea768c6069045078d5fd",
+    "sha256": "2057fec161f0d6b231b1c9091151088b7c5cbed6cbd63e71475a46dd1849d86e",
+    "evidence": "FFmpeg revision from libavutil"
+  },
+  {
+    "name": "fftw-3.3.11.tar.gz",
+    "url": "https://fftw.org/fftw-3.3.11.tar.gz",
+    "sha256": "5630c24cdeb33b131612f7eb4b1a9934234754f9f388ff8617458d0be6f239a1",
+    "evidence": "formula"
+  },
+  {
+    "name": "fldigi-4.2.13.tar.gz",
+    "url": "https://downloads.sourceforge.net/project/fldigi/fldigi/fldigi-4.2.13.tar.gz",
+    "sha256": "a1e8d990359ce9c0cce3ceb5116fd0cf72c95528969766898640ca6ca2dba8d4",
+    "evidence": "candidate"
+  },
+  {
+    "name": "flmsg-4.0.24.tar.gz",
+    "url": "https://downloads.sourceforge.net/project/fldigi/flmsg/flmsg-4.0.24.tar.gz",
+    "sha256": "93340798d0f9ccafc7cb8d19d1146cb67279c79723c436b1d25da276399e0694",
+    "evidence": "candidate"
+  }
+]

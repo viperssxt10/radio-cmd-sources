@@ -1,0 +1,5 @@
+# Radio CMD 8.5.11 upstream sources, part 1
+
+These six original archives contain JS8Call, SDR++, fldigi, flmsg, FFmpeg and FFTW. Each project retains its own authorship and license. See LICENSE or COPYING files inside each archive. The lock file records download URLs, version evidence and SHA-256 values. FFTW is a dependency source reference. This collection is incomplete and contains no Radio CMD application or drivers installed on your Mac.
+
+For an independent build, extract each archive into a separate directory and follow the included upstream build documentation. The fldigi and flmsg build used ./configure --prefix=/absolute/install/path followed by make -j4. For FFmpeg use MACOSX_DEPLOYMENT_TARGET=13.0 and ./configure --prefix=/absolute/install/path --disable-doc --enable-network --enable-shared --disable-autodetect --enable-videotoolbox --enable-audiotoolbox --disable-programs followed by make and make install. Radio CMD packaging, SDR++ modifications and additional dependency records remain under review.
